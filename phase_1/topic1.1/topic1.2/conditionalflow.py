@@ -6,7 +6,7 @@ attendence_percentage = (classes_attended/total_classes)*100
 print(attendence_percentage)
 
 if attendence_percentage>=85.0:
-    print("your in safe zone")
+ print("your in safe zone")
 elif attendence_percentage>=75.0:
      print(" attend the classes regularly")
 elif attendence_percentage<75 and attendence_percentage >=66.0:
